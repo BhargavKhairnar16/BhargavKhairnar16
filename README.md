@@ -9,28 +9,27 @@ Computer Science undergraduate at **Dr. D. Y. Patil Institute of Engineering, Ak
 
 ---
 
-### Tech Stack
+### 🛠️ Tech Stack
 
-**Languages**
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white)
+**Languages**  
+![Languages](https://skillicons.dev/icons?i=python,java,js,cpp)
 
-**Web & Databases**
-![MERN](https://img.shields.io/badge/MERN%20Stack-000000?style=flat-square&logo=mongodb&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+**Web & Frontend**  
+![Web & Frontend](https://skillicons.dev/icons?i=html,css)
 
-**AI / ML & RAG**
-![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white)
-![ChromaDB](https://img.shields.io/badge/ChromaDB-FF6F00?style=flat-square)
-![Google Gemini API](https://img.shields.io/badge/Gemini%20API-4285F4?style=flat-square&logo=google&logoColor=white)
+**Databases & BaaS**  
+![Databases](https://skillicons.dev/icons?i=mysql,mongodb,firebase)
 
-**Cloud & Tools**
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonaws&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+**AI / ML & RAG**  
+![Scikit-Learn](https://skillicons.dev/icons?i=sklearn)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
+![ChromaDB](https://img.shields.io/badge/ChromaDB-FF6F00?style=for-the-badge)
+![Google Gemini API](https://img.shields.io/badge/Gemini%20API-4285F4?style=for-the-badge&logo=google&logoColor=white)
 
+**Cloud, DevOps & Tools**  
+![Tools](https://skillicons.dev/icons?i=aws,docker,vercel,git,github,postman,linux)
 ---
 
 ### Featured Projects
@@ -50,7 +49,6 @@ Computer Science undergraduate at **Dr. D. Y. Patil Institute of Engineering, Ak
 
 ---
 
-### GitHub Stats
+### 📊 GitHub Stats
 
-![Bhargav's GitHub stats](https://github-readme-stats.vercel.app/api?username=BhargavKhairnar16&show_icons=true&theme=transparent&hide_border=true)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=BhargavKhairnar16&layout=compact&theme=transparent&hide_border=true)
+![GitHub Streak](https://streak-stats.demolab.com?user=BhargavKhairnar16&theme=dark&hide_border=true&background=0D1117)
