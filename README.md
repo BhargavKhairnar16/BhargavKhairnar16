@@ -1,43 +1,73 @@
 <div align="center">
 
-# Bhargav Pratap Khairnar
+# Hi, I'm Bhargav 👋
 
-**Computer Science Undergraduate · AI/ML & Full-Stack Builder**  
-Pune, India · Dr. D. Y. Patil Institute of Engineering, Akurdi (2023–2027)
+### Final-year CS student building practical software: full-stack apps and applied AI
 
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/BhargavKhairnar16)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/bhargavkhairnar16)
-[![Email](https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:bpkhomekhairnar16@gmail.com)
+📍 Pune, India &nbsp;·&nbsp; 🎓 Dr. D. Y. Patil Institute of Engineering, Akurdi (2023–2027) &nbsp;·&nbsp; 💼 Looking for SDE roles
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/bhargavkhairnar16)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:bpkhomekhairnar16@gmail.com)
 
 </div>
 
 ---
 
-### About Me
+## 🚀 Featured Projects
 
-I build practical software across applied AI, local RAG pipelines, and the web. I care about clean architecture, reliable systems, and shipping things that actually solve a problem.
+### 🔎 [LogLens](https://github.com/BhargavKhairnar16/LogLens): server log anomaly detector
+A full-stack tool that takes JSON/NDJSON server logs, flags suspicious patterns with **plain, explainable rules**, stores every run, and shows the results on a dashboard.
 
-When I'm away from the keyboard, you'll usually find me outdoors—**hiking**, **exploring** new trails, **stargazing**, and trying my hand at **astrophotography**.
+- **Detects:** 5xx error spikes, repeated 401/403 attempts from one IP (brute force) and high-latency requests
+- **Backend:** Express API with validation and error handling, Mongoose models, run history stored in MongoDB
+- **Frontend:** React + Vite dashboard with stats cards, severity-coded anomaly table and history sidebar
+- **Summary:** plain-English explanation of the flagged anomalies, with a rule-based fallback
 
-- 🏆 **2× Smart India Hackathon (SIH) Qualifier** (2024–25, 2025–26)
-- 🥇 **1st Place** — Agile Pune Conference 2025
-- 🔬 **Zonal Level Presenter, Aavishkar 2025** — Poster on *Brain-Computer Interfaces (BCI): Translating the Language of Thought into Action*
-- 📜 **Oracle Cloud Infrastructure 2025** Certified Generative AI Professional · **AWS Cloud Essentials**
+`React` `Vite` `Node.js` `Express` `MongoDB` `Gemini API`
+
+<!-- Add a LogLens dashboard screenshot here once you have one:
+![LogLens dashboard](./path-to-screenshot.png) -->
+
+### 📄 [PDF Chatbot (RAG)](https://github.com/BhargavKhairnar16/pdf-chatbot-rag): chat with your documents
+A retrieval-augmented chatbot that answers questions from uploaded PDFs, with answers grounded in the document's own content rather than guesses.
+
+- PDF text extraction, chunking, vector embeddings and semantic retrieval with ChromaDB
+- Context-grounded answers from the Gemini API, served through a Streamlit interface
+
+`Python` `LangChain` `ChromaDB` `Gemini API` `Streamlit`
 
 ---
 
-### What I Work With
+## 🛠️ Tech I Use
 
-| Focus | Technologies |
+| | |
 | :--- | :--- |
-| **Core & Programming** | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white) ![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) |
-| **AI, Data & RAG** | ![Scikit-Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white) ![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white) ![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white) ![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white) ![ChromaDB](https://img.shields.io/badge/ChromaDB-FF6F00?style=flat-square) ![Gemini API](https://img.shields.io/badge/Gemini%20API-4285F4?style=flat-square&logo=google&logoColor=white) |
-| **Web & Storage** | ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white) ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white) ![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black) |
-| **Cloud & Workflow** | ![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonaws&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white) ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black) |
+| **Languages** | ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) |
+| **Web** | ![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black) ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white) ![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white) |
+| **AI / ML** | ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white) ![pandas](https://img.shields.io/badge/pandas-150458?style=flat-square&logo=pandas&logoColor=white) ![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white) ![Gemini](https://img.shields.io/badge/Gemini%20API-4285F4?style=flat-square&logo=google&logoColor=white) |
+| **Tools** | ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white) |
 
 ---
 
-### Selected Work
+## 🌱 Currently
 
-#### [pdf-chatbot-rag](https://github.com/BhargavKhairnar16/pdf-chatbot-rag)
-Local Retrieval-Augmented Generation (RAG) PDF chatbot for semantic document Q&A. Built with **Python
+- 🔧 Learning **PostgreSQL**, **Docker** and **AWS deployment**
+- 🧮 Practising **data structures and algorithms** in Java
+- 🏗️ Planning my next project: React + Express + PostgreSQL, deployed to AWS
+
+---
+
+## 🏆 Highlights
+
+- 🥇 **1st Place**, Agile Pune Conference 2025
+- 🔬 **Aavishkar Research Festival 2025**: institute-level winner; presented at zonal level (poster on *Brain-Computer Interfaces: Translating the Language of Thought into Action*)
+- 💡 **Smart India Hackathon**: institute-level qualifier two years running (2024–25, 2025–26)
+- 📜 **Oracle Cloud Infrastructure 2025 Generative AI Professional** · **AWS Cloud Essentials**
+
+---
+
+<div align="center">
+
+🌌 Off the keyboard: hiking, stargazing and astrophotography.
+
+</div>
