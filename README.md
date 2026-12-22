@@ -28,7 +28,7 @@ A full-stack tool that takes JSON/NDJSON server logs, flags suspicious patterns 
 <!-- Add a LogLens dashboard screenshot here once you have one:
 ![LogLens dashboard](./path-to-screenshot.png) -->
 
-### 📄 [PDF Chatbot (RAG)](https://github.com/BhargavKhairnar16/pdf-chatbot-rag): chat with your documents
+### 📄 [PDF Chatbot (RAG)](https://github.com/BhargavKhairnar16/rag-based-pdf-chatbot): chat with your documents
 A retrieval-augmented chatbot that answers questions from uploaded PDFs, with answers grounded in the document's own content rather than guesses.
 
 - PDF text extraction, chunking, vector embeddings and semantic retrieval with ChromaDB
